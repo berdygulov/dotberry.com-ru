@@ -1,7 +1,7 @@
 # SEO: содержание слайдов, 23.11 – 29.11.2026
 
 Текст для пустых SEO-слайдов в [еженедельной презентации отдела маркетинга](https://docs.google.com/presentation/d/15o6muEooYROclria-3-uEU9bAteuES3j/edit).
-Источник — [еженедельный отчёт](../2026-11-30-weekly.md), [TECH-SEO-AUDIT.md](../../TECH-SEO-AUDIT.md), [PLAN.md](../../PLAN.md).
+Источник — [еженедельный отчёт](../2026-11-30-weekly.md), [TECH-SEO-AUDIT.md](../../../TECH-SEO-AUDIT.md), [PLAN.md](../../../PLAN.md).
 Формулировки безличные: «проведён», «составлен».
 
 ---

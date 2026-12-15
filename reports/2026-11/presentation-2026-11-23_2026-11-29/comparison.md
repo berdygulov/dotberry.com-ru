@@ -1,6 +1,6 @@
 # Сопоставление отчёта отдела маркетинга с SEO-задачами, 23.11 – 29.11.2026
 
-Источники: [презентация отдела](https://docs.google.com/presentation/d/15o6muEooYROclria-3-uEU9bAteuES3j/edit) и SEO-задачи из [PLAN.md](../../PLAN.md) и [еженедельного отчёта](../2026-11-30-weekly.md).
+Источники: [презентация отдела](https://docs.google.com/presentation/d/15o6muEooYROclria-3-uEU9bAteuES3j/edit) и SEO-задачи из [PLAN.md](../../../PLAN.md) и [еженедельного отчёта](../2026-11-30-weekly.md).
 
 ## Где задачи пересекаются
 
