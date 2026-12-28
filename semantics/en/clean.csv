@@ -68,8 +68,8 @@ cluster,keyword,main_keyword,vol_US,vol_target,vol_global,competitors_ranking,is
 Оплата криптовалютой,buy domain btc,buy domain bitcoin,20,,30,"monstermegs.com, incognet.io, regxa.com",,,Кандидат,В ядро,,"R1, R6, R10"
 Оплата криптовалютой,domain with crypto,domain with crypto,10,,60,,,,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,buy domain using crypto,buy domain using crypto,10,,40,,,да,Кандидат,В ядро,,"R1, R2"
-Оплата криптовалютой,buy domain with monero,buy domain with monero,10,20,40,,да,да,Кандидат,Отложено: Monero (уточнить у руководства),,"R0, R1, R2"
-Оплата криптовалютой,buy domain with xmr,buy domain with monero,0,0,10,,да,да,Кандидат,Отложено: Monero (уточнить у руководства),,"R0, R1"
+Оплата криптовалютой,buy domain with monero,buy domain with monero,10,20,40,,да,да,Кандидат,Исключить: нет такой оплаты,,"R0, R1, R2"
+Оплата криптовалютой,buy domain with xmr,buy domain with monero,0,0,10,,да,да,Кандидат,Исключить: нет такой оплаты,,"R0, R1"
 Оплата криптовалютой,bitcoin domain registration,bitcoin domain registration,10,,40,,,,Проверить: web3 или оплата криптой,В ядро,,"R1, R2"
 Оплата криптовалютой,register domain with crypto,register domain with crypto,10,10,30,,да,да,Кандидат,В ядро,,"R0, R1"
 Оплата криптовалютой,domain registrars that accept bitcoin,domain registrars that accept bitcoin,10,,20,,,,Кандидат,В ядро,,R1
@@ -80,7 +80,7 @@ cluster,keyword,main_keyword,vol_US,vol_target,vol_global,competitors_ranking,is
 Оплата криптовалютой,domain bitcoin,domain bitcoin,10,,20,,,,Проверить: web3 или оплата криптой,В ядро,"смешанная выдача: оплата биткоином 5 из 9, остальное web3",R1
 Оплата криптовалютой,where can i buy domains with crypto?,where can i buy domains with crypto?,10,,10,,,,Кандидат,В ядро,,R1
 Оплата криптовалютой,crypto domain name providers,crypto domain name providers,10,,10,,,,Проверить: web3 или оплата криптой,В ядро,"смешанная выдача: оплата криптой 5 из 9, остальное web3",R1
-Оплата криптовалютой,domain xmr,domain xmr,10,,10,,,,Проверить: web3 или оплата криптой,Отложено: Monero (уточнить у руководства),,R1
+Оплата криптовалютой,domain xmr,domain xmr,10,,10,,,,Проверить: web3 или оплата криптой,Исключить: нет такой оплаты,,R1
 Оплата криптовалютой,buy domain crypto payment,buy domain crypto payment,0,,30,,,,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,buy xyz domain with crypto,buy xyz domain with crypto,0,,30,,,да,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,cheap domain with crypto,cheap domain with crypto,0,,30,,,,Кандидат,В ядро,,R1
@@ -853,12 +853,12 @@ WHOIS и приватность,offshore domain provider,offshore domain provide
 Оплата криптовалютой,buy domain for usdt,buy domain by usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name usdt,buy domain by usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain for bitcoin,buy domain for bitcoin,,,,,,да,Проверить: web3 или оплата криптой,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,buy domain for monero,buy domain for monero,,,,,,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R9
+Оплата криптовалютой,buy domain for monero,buy domain for monero,,,,,,да,Проверить: нет объёма в Ahrefs,Исключить: нет такой оплаты,,R9
 Оплата криптовалютой,buy domain in usdt,buy domain in usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name for crypto,buy domain name for crypto,,,,,,да,Проверить: web3 или оплата криптой,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name by crypto,buy domain name for crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name in crypto,buy domain name in crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,buy domain name with monero,buy domain name with monero,,,,,,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R9
+Оплата криптовалютой,buy domain name with monero,buy domain name with monero,,,,,,да,Проверить: нет объёма в Ahrefs,Исключить: нет такой оплаты,,R9
 Оплата криптовалютой,buy domain online with crypto,buy domain online with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain pay with bitcoin,buy domain pay with bitcoin,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain pay with usdt,buy domain pay with usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
@@ -872,7 +872,7 @@ WHOIS и приватность,offshore domain provider,offshore domain provide
 Оплата криптовалютой,domain registrar accept crypto,domain registrar accept crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registrar crypto,domain registrar crypto,,,,,да,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R0
 Оплата криптовалютой,domain registrar crypto payment,domain registrar crypto payment,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,domain registrar monero,domain registrar monero,,,,,да,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R0
+Оплата криптовалютой,domain registrar monero,domain registrar monero,,,,,да,да,Проверить: нет объёма в Ahrefs,Исключить: нет такой оплаты,,R0
 Оплата криптовалютой,domain registrar with crypto,domain registrar with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registration crypto payment,domain registration crypto payment,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registration with crypto,domain registration with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9

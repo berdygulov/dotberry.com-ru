@@ -23,7 +23,7 @@ cluster,seed,page_type,vol_US,vol_GB,vol_CA,vol_AU,vol_target,vol_global,kd_US,k
 Оплата криптовалютой,buy domain with bitcoin,Bitcoin,80,0,0,0,80,200,29,,100,,buy domain with crypto,да,Есть спрос,
 Оплата криптовалютой,register domain with bitcoin,Bitcoin,0,0,0,0,0,0,,,,,,да,Мало спроса,
 Оплата криптовалютой,domain registrar bitcoin,Bitcoin,0,0,0,0,0,0,,,,,,да,Мало спроса,
-Оплата криптовалютой,buy domain with monero,Monero,10,10,0,0,20,40,,,,,,да,Мало спроса,"Спрос маленький. В ответе руководства 28.12.2026 Monero нет: уточнить"
+Оплата криптовалютой,buy domain with monero,Monero,10,10,0,0,20,40,,,,,,да,Мало спроса,"Monero не принимаем (ответ руководства 28.12.2026)"
 Оплата криптовалютой,buy domain with xmr,Monero,0,0,0,,0,10,,,,,,да,Мало спроса,
 Оплата криптовалютой,domain registrar monero,Monero,,,,,,,,,,,,да,Нет в базе Ahrefs,"Ahrefs не вернул данных, в подсказках Google есть"
 Оплата криптовалютой,buy domain with usdt,USDT,30,10,0,0,40,100,,,,,,да,Есть спрос,
