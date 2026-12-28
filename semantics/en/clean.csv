@@ -68,8 +68,8 @@ cluster,keyword,main_keyword,vol_US,vol_target,vol_global,competitors_ranking,is
 Оплата криптовалютой,buy domain btc,buy domain bitcoin,20,,30,"monstermegs.com, incognet.io, regxa.com",,,Кандидат,В ядро,,"R1, R6, R10"
 Оплата криптовалютой,domain with crypto,domain with crypto,10,,60,,,,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,buy domain using crypto,buy domain using crypto,10,,40,,,да,Кандидат,В ядро,,"R1, R2"
-Оплата криптовалютой,buy domain with monero,buy domain with monero,10,20,40,,да,да,Кандидат,В ядро,,"R0, R1, R2"
-Оплата криптовалютой,buy domain with xmr,buy domain with monero,0,0,10,,да,да,Кандидат,В ядро,,"R0, R1"
+Оплата криптовалютой,buy domain with monero,buy domain with monero,10,20,40,,да,да,Кандидат,Отложено: Monero (уточнить у руководства),,"R0, R1, R2"
+Оплата криптовалютой,buy domain with xmr,buy domain with monero,0,0,10,,да,да,Кандидат,Отложено: Monero (уточнить у руководства),,"R0, R1"
 Оплата криптовалютой,bitcoin domain registration,bitcoin domain registration,10,,40,,,,Проверить: web3 или оплата криптой,В ядро,,"R1, R2"
 Оплата криптовалютой,register domain with crypto,register domain with crypto,10,10,30,,да,да,Кандидат,В ядро,,"R0, R1"
 Оплата криптовалютой,domain registrars that accept bitcoin,domain registrars that accept bitcoin,10,,20,,,,Кандидат,В ядро,,R1
@@ -80,7 +80,7 @@ cluster,keyword,main_keyword,vol_US,vol_target,vol_global,competitors_ranking,is
 Оплата криптовалютой,domain bitcoin,domain bitcoin,10,,20,,,,Проверить: web3 или оплата криптой,В ядро,"смешанная выдача: оплата биткоином 5 из 9, остальное web3",R1
 Оплата криптовалютой,where can i buy domains with crypto?,where can i buy domains with crypto?,10,,10,,,,Кандидат,В ядро,,R1
 Оплата криптовалютой,crypto domain name providers,crypto domain name providers,10,,10,,,,Проверить: web3 или оплата криптой,В ядро,"смешанная выдача: оплата криптой 5 из 9, остальное web3",R1
-Оплата криптовалютой,domain xmr,domain xmr,10,,10,,,,Проверить: web3 или оплата криптой,В ядро,,R1
+Оплата криптовалютой,domain xmr,domain xmr,10,,10,,,,Проверить: web3 или оплата криптой,Отложено: Monero (уточнить у руководства),,R1
 Оплата криптовалютой,buy domain crypto payment,buy domain crypto payment,0,,30,,,,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,buy xyz domain with crypto,buy xyz domain with crypto,0,,30,,,да,Кандидат,В ядро,,"R1, R2"
 Оплата криптовалютой,cheap domain with crypto,cheap domain with crypto,0,,30,,,,Кандидат,В ядро,,R1
@@ -761,7 +761,7 @@ WHOIS и приватность,hide whois,hide whois,0,,10,,,да,Кандид�
 Информационные,.help domain meaning,.help domain meaning,0,,10,,,да,Кандидат,В ядро,,R7
 Информационные,how to hide domain ownership,how to hide domain ownership,0,0,0,,да,да,Кандидат,В ядро,,R0
 Информационные,.agency domain meaning,.agency domain meaning,0,,,nicenic.net,,,Кандидат,В ядро,,R6
-Оплата криптовалютой,buy domain with ton,buy domain with ton,,,,,да,да,Проверить: оплата TON,Отложено: вопрос №1 (TON),,R0
+Оплата криптовалютой,buy domain with ton,buy domain with ton,,,,,да,да,Проверить: оплата TON,Исключить: нет такой оплаты,,R0
 WHOIS и приватность,offshore domain,offshore domain,100,120,350,hostcay.com,да,да,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,"R0, R2, R6"
 WHOIS и приватность,offshore domains,offshore domain,100,,150,,,,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,R2
 WHOIS и приватность,offshore domain name,offshore domain,,,,,,да,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,R9
@@ -775,24 +775,24 @@ WHOIS и приватность,offshore domain buy,offshore domain buy,,,,,,д�
 WHOIS и приватность,offshore domain purchase,offshore domain buy,,,,,,да,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,R9
 WHOIS и приватность,offshore domain provider,offshore domain provider,,,,,,да,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,R9
 Информационные,offshore domain meaning,offshore domain meaning,,,,,,да,Проверить: «offshore»,Отложено: вопрос №8 («offshore»),,R9
-Общие доменные,domain transfer,domain transfer,2200,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,domain name transfer,domain transfer,700,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,cheap domain transfer,cheap domain transfer,350,,800,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R8
-Общие доменные,domain transfer service,domain transfer service,200,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,domain transfer cost,domain transfer cost,150,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,transfer domain ownership,transfer domain ownership,100,,200,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,"R3, R6"
-Общие доменные,domain ownership transfer,transfer domain ownership,70,,100,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R3
-Общие доменные,domain registration transfer,domain registration transfer,100,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,domain transfer offer,domain transfer offer,90,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,move domain,move domain,50,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,domain transfer time,domain transfer time,40,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Общие доменные,free domain transfers,free domain transfers,10,,,porkbun.com,,,Исключить: бесплатные домены,Отложено: вопрос №9 (входящий трансфер),,R6
-Информационные,how to transfer a domain name,how to transfer a domain name,400,,800,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R4
-Информационные,how to transfer domain name,how to transfer a domain name,150,,300,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R4
-Информационные,how to transfer domain ownership,how to transfer domain ownership,100,,200,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R3
-Информационные,how to transfer domain name ownership,how to transfer domain ownership,80,,100,,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R3
-Информационные,how long to transfer domain,how long to transfer domain,50,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
-Информационные,how to transfer domain registration,how to transfer domain registration,50,,,porkbun.com,,,Проверить: трансфер,Отложено: вопрос №9 (входящий трансфер),,R6
+Общие доменные,domain transfer,domain transfer,2200,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,domain name transfer,domain transfer,700,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,cheap domain transfer,cheap domain transfer,350,,800,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R8
+Общие доменные,domain transfer service,domain transfer service,200,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,domain transfer cost,domain transfer cost,150,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,transfer domain ownership,transfer domain ownership,100,,200,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,"R3, R6"
+Общие доменные,domain ownership transfer,transfer domain ownership,70,,100,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R3
+Общие доменные,domain registration transfer,domain registration transfer,100,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,domain transfer offer,domain transfer offer,90,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,move domain,move domain,50,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,domain transfer time,domain transfer time,40,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Общие доменные,free domain transfers,free domain transfers,10,,,porkbun.com,,,Исключить: бесплатные домены,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Информационные,how to transfer a domain name,how to transfer a domain name,400,,800,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R4
+Информационные,how to transfer domain name,how to transfer a domain name,150,,300,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R4
+Информационные,how to transfer domain ownership,how to transfer domain ownership,100,,200,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R3
+Информационные,how to transfer domain name ownership,how to transfer domain ownership,80,,100,,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R3
+Информационные,how long to transfer domain,how long to transfer domain,50,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
+Информационные,how to transfer domain registration,how to transfer domain registration,50,,,porkbun.com,,,Проверить: трансфер,Отложено: снять KD и выдачу (входящий трансфер есть),,R6
 Анонимность и без KYC,orangewebsite anonymous domain hosting,orangewebsite anonymous domain hosting,900,,1000,orangewebsite.com,,,Проверить: прямой конкурент,Отложено: вопрос №10 (страницы сравнения),,"R2, R6"
 Анонимность и без KYC,njalla anonymous domain registration,njalla anonymous domain registration,10,,20,,,,Проверить: прямой конкурент,Отложено: вопрос №10 (страницы сравнения),,R2
 Общие доменные,njalla domain,njalla domain,80,,,njal.la,,,Проверить: прямой конкурент,Отложено: вопрос №10 (страницы сравнения),,R6
@@ -853,12 +853,12 @@ WHOIS и приватность,offshore domain provider,offshore domain provide
 Оплата криптовалютой,buy domain for usdt,buy domain by usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name usdt,buy domain by usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain for bitcoin,buy domain for bitcoin,,,,,,да,Проверить: web3 или оплата криптой,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,buy domain for monero,buy domain for monero,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
+Оплата криптовалютой,buy domain for monero,buy domain for monero,,,,,,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R9
 Оплата криптовалютой,buy domain in usdt,buy domain in usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name for crypto,buy domain name for crypto,,,,,,да,Проверить: web3 или оплата криптой,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name by crypto,buy domain name for crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain name in crypto,buy domain name in crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,buy domain name with monero,buy domain name with monero,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
+Оплата криптовалютой,buy domain name with monero,buy domain name with monero,,,,,,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R9
 Оплата криптовалютой,buy domain online with crypto,buy domain online with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain pay with bitcoin,buy domain pay with bitcoin,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,buy domain pay with usdt,buy domain pay with usdt,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
@@ -872,7 +872,7 @@ WHOIS и приватность,offshore domain provider,offshore domain provide
 Оплата криптовалютой,domain registrar accept crypto,domain registrar accept crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registrar crypto,domain registrar crypto,,,,,да,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R0
 Оплата криптовалютой,domain registrar crypto payment,domain registrar crypto payment,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
-Оплата криптовалютой,domain registrar monero,domain registrar monero,,,,,да,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R0
+Оплата криптовалютой,domain registrar monero,domain registrar monero,,,,,да,да,Проверить: нет объёма в Ahrefs,Отложено: Monero (уточнить у руководства),,R0
 Оплата криптовалютой,domain registrar with crypto,domain registrar with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registration crypto payment,domain registration crypto payment,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
 Оплата криптовалютой,domain registration with crypto,domain registration with crypto,,,,,,да,Проверить: нет объёма в Ahrefs,Без объёма: формулировки для текстов,,R9
@@ -1458,7 +1458,7 @@ WHOIS и приватность,bluehost domain privacy cost,,40,,150,,,да,И�
 Оплата криптовалютой,bitcoin domain,,30,,50,monstermegs.com,,,Исключить: web3-домены,Исключить: web3-домены,,"R1, R2, R6"
 Оплата криптовалютой,.bitcoin domain,,30,,40,,,,Исключить: web3-домены,Исключить: web3-домены,,"R1, R2"
 Оплата криптовалютой,buy .crypto domain,,30,,40,"incognet.io, regxa.com",,,Исключить: web3-домены,Исключить: web3-домены,,"R1, R2, R6"
-Оплата криптовалютой,buy domain with litecoin,,30,,40,,,,Исключить: нет такой оплаты,Исключить: нет такой оплаты,,"R7, R10"
+Оплата криптовалютой,buy domain with litecoin,buy domain with litecoin,30,,40,,,,Исключить: нет такой оплаты,В ядро,,"R7, R10"
 Информационные,how to connect my crypto wallet to web3 domain,,30,,30,,,,Исключить: web3-домены,Исключить: web3-домены,,R1
 Доменные зоны,.is domain registration,,30,,,orangewebsite.com,,,Исключить: зоны нет на сайте,Исключить: зоны нет на сайте,,R6
 Общие доменные,cheap domains hosting,,30,,,porkbun.com,,,Исключить: хостинг и почта,Исключить: хостинг и почта,,R6
@@ -1511,7 +1511,7 @@ WHOIS и приватность,private email domains,,10,,20,,,,Исключи�
 Оплата криптовалютой,buy hosting and domain with crypto,,0,,10,,,,Исключить: хостинг и почта,Исключить: хостинг и почта,,R1
 Оплата криптовалютой,domain for crypto,,0,,10,,,,Исключить: web3-домены,Исключить: web3-домены,,R1
 Оплата криптовалютой,domains for crypto,,0,,10,,,,Исключить: web3-домены,Исключить: web3-домены,,R1
-Оплата криптовалютой,buy domain with ethereum,,0,0,0,,да,да,Исключить: нет такой оплаты,Исключить: нет такой оплаты,,R0
+Оплата криптовалютой,buy domain with ethereum,buy domain with ethereum,0,0,0,,да,да,Исключить: нет такой оплаты,В ядро,,R0
 Доменные зоны,buy .zip domain,,0,,,porkbun.com,,,Исключить: зоны нет на сайте,Исключить: зоны нет на сайте,,R6
 Доменные зоны,cheap .in domain name,,0,,,porkbun.com,,,Исключить: зоны нет на сайте,Исключить: зоны нет на сайте,,R6
 Общие доменные,free org domain for nonprofit,,0,,,porkbun.com,,,Исключить: бесплатные домены,Исключить: бесплатные домены,,R6

@@ -23,13 +23,13 @@ cluster,seed,page_type,vol_US,vol_GB,vol_CA,vol_AU,vol_target,vol_global,kd_US,k
 Оплата криптовалютой,buy domain with bitcoin,Bitcoin,80,0,0,0,80,200,29,,100,,buy domain with crypto,да,Есть спрос,
 Оплата криптовалютой,register domain with bitcoin,Bitcoin,0,0,0,0,0,0,,,,,,да,Мало спроса,
 Оплата криптовалютой,domain registrar bitcoin,Bitcoin,0,0,0,0,0,0,,,,,,да,Мало спроса,
-Оплата криптовалютой,buy domain with monero,Monero,10,10,0,0,20,40,,,,,,да,Мало спроса,"Спрос маленький, но это прямая аудитория: Monero принимаем"
+Оплата криптовалютой,buy domain with monero,Monero,10,10,0,0,20,40,,,,,,да,Мало спроса,"Спрос маленький. В ответе руководства 28.12.2026 Monero нет: уточнить"
 Оплата криптовалютой,buy domain with xmr,Monero,0,0,0,,0,10,,,,,,да,Мало спроса,
 Оплата криптовалютой,domain registrar monero,Monero,,,,,,,,,,,,да,Нет в базе Ahrefs,"Ahrefs не вернул данных, в подсказках Google есть"
 Оплата криптовалютой,buy domain with usdt,USDT,30,10,0,0,40,100,,,,,,да,Есть спрос,
 Оплата криптовалютой,register domain with usdt,USDT,,,,,,,,,,,,да,Нет в базе Ahrefs,
-Оплата криптовалютой,buy domain with ton,TON,,,,,,,,,,,,да,Нет в базе Ahrefs,"Ahrefs не вернул данных. TON указан в описании главной, но в тексте страницы нет: уточнить у руководства, принимаем ли"
-Оплата криптовалютой,buy domain with ethereum,ETH,0,0,0,0,0,0,,,,,,да,Мало спроса,"ETH на сайте не принимаем: страницу не делаем, пока нет оплаты"
+Оплата криптовалютой,buy domain with ton,TON,,,,,,,,,,,,да,Нет в базе Ahrefs,"Ahrefs не вернул данных. TON не принимаем (ответ руководства 28.12.2026)"
+Оплата криптовалютой,buy domain with ethereum,ETH,0,0,0,0,0,0,,,,,,да,Мало спроса,"ETH принимаем (ответ руководства 28.12.2026). Упомянуть на общей странице об оплате криптой"
 Оплата криптовалютой,buy com domain with crypto,Зона .com,,,,,,,,,,,,да,Нет в базе Ahrefs,
 WHOIS и приватность,whois privacy,WHOIS-приватность,400,150,90,90,730,1600,51,59,93000,3.5,whois,да,Есть спрос,"Высокий KD: в топе сервисы WHOIS-проверки. Parent topic — «whois», интент смешанный"
 WHOIS и приватность,whois privacy protection,WHOIS-приватность,200,50,10,10,270,500,0,,0,3.5,withheld for privacy ehf,да,Есть спрос,"KD 0 ненадёжен. Часть запросов — поиск служб, указанных в WHOIS (parent topic «withheld for privacy ehf»)"
